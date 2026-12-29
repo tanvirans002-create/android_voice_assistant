@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Voice Assistant</string>
+    <string name="accessibility_service_description">Lets you control your phone by voice. Triple-press Volume Up, then say a command such as open an app, search YouTube or WhatsApp, or call a contact. The app announces the name of each app you open. Speech is processed by your device\'s speech recognizer. Only YouTube search text is sent to Google\'s YouTube API.</string>
+</resources>
